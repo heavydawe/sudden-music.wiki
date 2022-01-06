@@ -1,5 +1,7 @@
 Welcome to the sudden-music wiki!
 
+This website works similarly to other DAW programs (on a basic level).
+
 A quick review on how to use this site:
 - Use double click to create new MIDI clips or MIDI notes.
 - Use right-click to delete MIDI clips or MIDI notes.
